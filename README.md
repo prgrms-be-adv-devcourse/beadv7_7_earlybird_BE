@@ -4,6 +4,12 @@
 
 > 프로그래머스 백엔드 심화 데브코스 7기 · 7회차 세미프로젝트 · **5팀**
 
+## 시연 영상
+
+[![얼리버드 시연 영상](docs/demo.gif)](https://youtu.be/uOmnZXpffyw)
+
+주요 장면 미리보기입니다. 누르면 [YouTube에서 전체 영상](https://youtu.be/uOmnZXpffyw)(약 7분)을 볼 수 있습니다.
+
 ## 팀원
 
 | 이름 | 역할 |
